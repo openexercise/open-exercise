@@ -1,0 +1,170 @@
+{
+  "$schema": "https://openexercise.org/schema/v0/exercise.json",
+  "aliases": [
+    {
+      "text": "Tandem Stand",
+      "kind": "common"
+    },
+    {
+      "text": "Heel-to-Toe Stand",
+      "kind": "common"
+    },
+    {
+      "text": "Heel-to-Toe Stance",
+      "kind": "common"
+    },
+    {
+      "text": "Tandem Balance",
+      "kind": "common"
+    }
+  ],
+  "anatomy": {
+    "muscles": [
+      {
+        "muscle": "gluteus-medius",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "peroneals",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "tibialis-anterior",
+        "role": "synergist"
+      },
+      {
+        "muscle": "soleus",
+        "role": "synergist"
+      },
+      {
+        "muscle": "foot-intrinsics",
+        "role": "synergist"
+      },
+      {
+        "muscle": "transversus-abdominis",
+        "role": "stabilizer"
+      }
+    ],
+    "joints": [
+      {
+        "joint": "ankle",
+        "actions": [
+          "isometric-stabilization"
+        ]
+      },
+      {
+        "joint": "hip",
+        "actions": [
+          "isometric-stabilization"
+        ]
+      }
+    ]
+  },
+  "classification": {
+    "modalities": [
+      "balance",
+      "rehabilitation"
+    ],
+    "movement_patterns": [
+      "balance"
+    ],
+    "mechanics": "not-applicable",
+    "force": "static",
+    "kinetic_chain": "closed",
+    "laterality": "bilateral",
+    "planes": [
+      "frontal"
+    ],
+    "contraction": [
+      "isometric"
+    ],
+    "level": "beginner"
+  },
+  "equipment": {
+    "optional": [
+      "wall",
+      "chair"
+    ],
+    "required": []
+  },
+  "id": "oec:tandem-stance",
+  "instructions": {
+    "setup": [
+      "Stand tall beside a wall, counter or sturdy chair you can hold if you need to."
+    ],
+    "steps": [
+      "Place one foot directly in front of the other, so the heel of the front foot touches the toes of the back foot.",
+      "Hold the position with your eyes open, using the support only as much as you need.",
+      "After the set time, step out and repeat with the other foot in front."
+    ],
+    "breathing": "Breathe steadily and calmly throughout the hold.",
+    "cues": [
+      "Heel to toe, in one line",
+      "Eyes ahead",
+      "Stand tall"
+    ],
+    "common_faults": [
+      {
+        "fault": "Leaving a gap or setting the feet side by side.",
+        "correction": "Bring the front heel right against the back toes, in a straight line."
+      }
+    ],
+    "safety": {
+      "precautions": [
+        "Stand within reach of a wall, counter or sturdy chair so you can steady yourself."
+      ],
+      "spotter": "not-needed"
+    }
+  },
+  "measurement": {
+    "duration_counted": "per-side",
+    "load": {
+      "kind": "none"
+    },
+    "profiles": [
+      {
+        "required": [
+          "duration"
+        ],
+        "optional": [
+          "rpe"
+        ]
+      }
+    ],
+    "records": {}
+  },
+  "name": "Tandem Stance",
+  "provenance": {
+    "generated": [
+      "/name",
+      "/summary",
+      "/classification",
+      "/anatomy",
+      "/equipment",
+      "/measurement",
+      "/instructions",
+      "/setup",
+      "/relations"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "review": {
+      "status": "machine-generated",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-18"
+    }
+  },
+  "relations": [
+    {
+      "type": "regression-of",
+      "target": "oec:single-leg-stance"
+    }
+  ],
+  "setup": {
+    "position": "standing",
+    "stance": {
+      "kind": "tandem"
+    }
+  },
+  "status": "active",
+  "summary": "Standing with one foot directly in front of the other, heel against toes, held for time; a balance exercise and test for older adults."
+}

@@ -223,6 +223,14 @@
     {
       "type": "part-of",
       "target": "oec:squat-thrust"
+    },
+    {
+      "type": "progression-of",
+      "target": "oec:mini-squat"
+    },
+    {
+      "type": "progression-of",
+      "target": "oec:sit-to-stand"
     }
   ],
   "setup": {

@@ -203,6 +203,12 @@
       }
     ]
   },
+  "relations": [
+    {
+      "type": "progression-of",
+      "target": "oec:single-leg-stance"
+    }
+  ],
   "setup": {
     "position": "standing",
     "stance": {

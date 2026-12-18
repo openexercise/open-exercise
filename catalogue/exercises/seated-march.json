@@ -1,0 +1,181 @@
+{
+  "$schema": "https://openexercise.org/schema/v0/exercise.json",
+  "aliases": [
+    {
+      "text": "Seated Marching",
+      "kind": "common"
+    },
+    {
+      "text": "Chair March",
+      "kind": "common"
+    },
+    {
+      "text": "Seated Knee Lift",
+      "kind": "common"
+    }
+  ],
+  "anatomy": {
+    "muscles": [
+      {
+        "muscle": "iliopsoas",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "rectus-femoris",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "tensor-fasciae-latae",
+        "role": "synergist"
+      },
+      {
+        "muscle": "rectus-abdominis",
+        "role": "stabilizer"
+      },
+      {
+        "muscle": "transversus-abdominis",
+        "role": "stabilizer"
+      }
+    ],
+    "joints": [
+      {
+        "joint": "hip",
+        "actions": [
+          "flexion",
+          "extension"
+        ]
+      },
+      {
+        "joint": "lumbar-spine",
+        "actions": [
+          "isometric-stabilization"
+        ]
+      }
+    ]
+  },
+  "classification": {
+    "modalities": [
+      "cardio",
+      "mobility",
+      "rehabilitation"
+    ],
+    "movement_patterns": [
+      "mobility-drill"
+    ],
+    "mechanics": "isolation",
+    "force": "pull",
+    "kinetic_chain": "open",
+    "laterality": "alternating",
+    "planes": [
+      "sagittal"
+    ],
+    "contraction": [
+      "dynamic"
+    ],
+    "level": "beginner"
+  },
+  "equipment": {
+    "optional": [
+      "ankle-weight"
+    ],
+    "required": [
+      [
+        "chair"
+      ]
+    ]
+  },
+  "id": "oec:seated-march",
+  "instructions": {
+    "setup": [
+      "Sit tall near the front of a sturdy chair with your feet flat on the floor, hip-width apart.",
+      "Hold the sides of the seat lightly, or let your arms hang or swing."
+    ],
+    "steps": [
+      "Lift one knee toward the ceiling, raising the foot a few inches off the floor.",
+      "Lower the foot back to the floor under control.",
+      "Lift the other knee, and keep alternating at a steady marching pace."
+    ],
+    "breathing": "Breathe steadily throughout; don't hold your breath.",
+    "cues": [
+      "Sit tall",
+      "Lift from the hip",
+      "Set each foot down softly"
+    ],
+    "common_faults": [
+      {
+        "fault": "Slumping or leaning back to lift the knee.",
+        "correction": "Keep your chest up and lift only as high as you can while sitting tall."
+      }
+    ],
+    "safety": {
+      "precautions": [
+        "Use a stable chair without wheels."
+      ],
+      "spotter": "not-needed"
+    }
+  },
+  "measurement": {
+    "duration_counted": "total",
+    "load": {
+      "kind": "bodyweight"
+    },
+    "profiles": [
+      {
+        "required": [
+          "duration"
+        ],
+        "optional": [
+          "reps",
+          "heart-rate",
+          "rpe"
+        ]
+      },
+      {
+        "required": [
+          "reps"
+        ],
+        "optional": [
+          "duration",
+          "rpe"
+        ]
+      }
+    ],
+    "records": {},
+    "reps_counted": "total"
+  },
+  "name": "Seated March",
+  "provenance": {
+    "generated": [
+      "/name",
+      "/summary",
+      "/classification",
+      "/anatomy",
+      "/equipment",
+      "/measurement",
+      "/instructions",
+      "/setup",
+      "/relations"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "review": {
+      "status": "machine-generated",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-18"
+    }
+  },
+  "relations": [
+    {
+      "type": "regression-of",
+      "target": "oec:high-knee-march"
+    },
+    {
+      "type": "substitute-for",
+      "target": "oec:high-knee-march"
+    }
+  ],
+  "setup": {
+    "position": "seated"
+  },
+  "status": "active",
+  "summary": "Alternately lifting each knee while sitting in a chair, a low-impact way to raise the heart rate and work the hip flexors without standing."
+}

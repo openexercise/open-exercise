@@ -20,6 +20,14 @@
     {
       "text": "Calf Raise",
       "kind": "common"
+    },
+    {
+      "text": "Heel Raise",
+      "kind": "common"
+    },
+    {
+      "text": "Heel Raises",
+      "kind": "common"
     }
   ],
   "anatomy": {

@@ -12,6 +12,14 @@
     {
       "text": "Standing March",
       "kind": "common"
+    },
+    {
+      "text": "March in Place",
+      "kind": "common"
+    },
+    {
+      "text": "Marching in Place",
+      "kind": "common"
     }
   ],
   "anatomy": {
@@ -228,6 +236,10 @@
     {
       "type": "regression-of",
       "target": "oec:high-knee-skip"
+    },
+    {
+      "type": "progression-of",
+      "target": "oec:seated-march"
     }
   ],
   "setup": {

@@ -1,0 +1,211 @@
+{
+  "$schema": "https://openexercise.org/schema/v0/exercise.json",
+  "aliases": [
+    {
+      "text": "Sit to Stand",
+      "kind": "common"
+    },
+    {
+      "text": "Chair Stand",
+      "kind": "common"
+    },
+    {
+      "text": "Chair Stands",
+      "kind": "common"
+    },
+    {
+      "text": "Chair Rise",
+      "kind": "common"
+    },
+    {
+      "text": "STS",
+      "kind": "abbreviation"
+    }
+  ],
+  "anatomy": {
+    "muscles": [
+      {
+        "muscle": "quadriceps",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "gluteus-maximus",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "hamstrings",
+        "role": "synergist"
+      },
+      {
+        "muscle": "adductor-magnus",
+        "role": "synergist"
+      },
+      {
+        "muscle": "soleus",
+        "role": "synergist"
+      },
+      {
+        "muscle": "erector-spinae",
+        "role": "stabilizer"
+      },
+      {
+        "muscle": "rectus-abdominis",
+        "role": "stabilizer"
+      }
+    ],
+    "joints": [
+      {
+        "joint": "hip",
+        "actions": [
+          "flexion",
+          "extension"
+        ]
+      },
+      {
+        "joint": "knee",
+        "actions": [
+          "flexion",
+          "extension"
+        ]
+      },
+      {
+        "joint": "ankle",
+        "actions": [
+          "dorsiflexion",
+          "plantarflexion"
+        ]
+      }
+    ]
+  },
+  "classification": {
+    "modalities": [
+      "calisthenics",
+      "rehabilitation",
+      "strength"
+    ],
+    "movement_patterns": [
+      "squat"
+    ],
+    "mechanics": "compound",
+    "force": "push",
+    "kinetic_chain": "closed",
+    "laterality": "bilateral",
+    "planes": [
+      "sagittal"
+    ],
+    "contraction": [
+      "dynamic"
+    ],
+    "level": "beginner"
+  },
+  "equipment": {
+    "required": [
+      [
+        "chair"
+      ]
+    ]
+  },
+  "id": "oec:sit-to-stand",
+  "instructions": {
+    "setup": [
+      "Place a sturdy chair without wheels against a wall so it can't slide.",
+      "Sit near the front of the seat with your feet flat on the floor, about hip-width apart and slightly behind your knees.",
+      "Cross your arms over your chest, or rest your hands on the armrests or your thighs if you need their help."
+    ],
+    "steps": [
+      "Lean your chest forward over your feet.",
+      "Press through your feet and stand up fully, with your hips and knees straight.",
+      "Reach back with your hips and lower yourself under control until you are sitting fully on the seat.",
+      "Repeat for the number of repetitions, or as many as you can in a set time."
+    ],
+    "breathing": "Breathe out as you stand up and breathe in as you sit back down.",
+    "cues": [
+      "Nose over toes",
+      "Stand all the way up",
+      "Sit down slowly, don't drop"
+    ],
+    "common_faults": [
+      {
+        "fault": "Rocking back and swinging forward to get up.",
+        "correction": "Move your feet back and lean forward before you stand, so your weight is over your feet."
+      },
+      {
+        "fault": "Dropping onto the seat.",
+        "correction": "Reach back with your hips and lower yourself slowly until you touch the seat."
+      },
+      {
+        "fault": "Knees falling inward as you stand.",
+        "correction": "Keep your knees in line with your toes."
+      }
+    ],
+    "safety": {
+      "precautions": [
+        "Use a stable chair that can't slide or tip, and have something sturdy to hold if your balance is unsteady.",
+        "Using your hands on the armrests or thighs is fine; note it when you log, since it makes the exercise easier."
+      ],
+      "spotter": "not-needed"
+    }
+  },
+  "measurement": {
+    "load": {
+      "convention": "not-applicable",
+      "kind": "bodyweight"
+    },
+    "profiles": [
+      {
+        "required": [
+          "reps"
+        ],
+        "optional": [
+          "duration",
+          "rpe"
+        ]
+      }
+    ],
+    "records": {},
+    "reps_counted": "total"
+  },
+  "name": "Sit-to-Stand",
+  "provenance": {
+    "generated": [
+      "/name",
+      "/summary",
+      "/classification",
+      "/anatomy",
+      "/equipment",
+      "/measurement",
+      "/instructions",
+      "/setup",
+      "/relations"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "review": {
+      "status": "machine-generated",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-18"
+    }
+  },
+  "relations": [
+    {
+      "type": "regression-of",
+      "target": "oec:bodyweight-box-squat"
+    },
+    {
+      "type": "variation-of",
+      "target": "oec:bodyweight-box-squat"
+    },
+    {
+      "type": "regression-of",
+      "target": "oec:bodyweight-squat"
+    }
+  ],
+  "setup": {
+    "position": "standing",
+    "range": "box",
+    "stance": {
+      "kind": "parallel"
+    }
+  },
+  "status": "active",
+  "summary": "Standing up from a chair and sitting fully back down, often with the arms crossed; the movement of the 30-second chair stand test."
+}
