@@ -11,6 +11,10 @@
     },
     {
       "text": "March or jog in place",
+      "kind": "legacy"
+    },
+    {
+      "text": "Jogging in Place",
       "kind": "common"
     }
   ],

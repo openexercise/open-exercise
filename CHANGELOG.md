@@ -26,6 +26,18 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 
 ## Unreleased
 
+- **Records (additions), words older adults and physiotherapists use (#41):** `oec:sit-to-stand`
+  (Sit to Stand, Chair Stand, Chair Rise: sitting fully down on a chair, the 30-second chair stand
+  test's movement, so its reps aren't a box squat's), `oec:seated-march`, `oec:single-leg-stance`
+  (eyes open, firm floor; Single-Leg Balance, One-Leg Stand), `oec:tandem-stance` (Heel-to-Toe
+  Stand) and `oec:mini-squat`. All five are `machine-generated` (`claude-opus-5-5`) and wait for a
+  person's review. Close siblings now relate to them.
+- **Aliases that change matches:** "March in Place" and "Marching in Place" match
+  `oec:high-knee-march`, the low-impact standing march, as `common`; on `oec:jog-in-place` "March
+  in Place" stays `legacy` and "March or jog in place" becomes `legacy`, so a matcher stops sending
+  marching to Jog in Place (which gains "Jogging in Place"). "Heel Raise" and "Heel Raises" match
+  `oec:standing-calf-raise`. An app that stored the earlier match keeps its IDs.
+
 - **Pages artifact v4:** The Pages deploy uses `actions/upload-pages-artifact` v4.0.0 (was v3.0.1).
   v3 calls `actions/upload-artifact@v4` by tag inside itself, which the organization's SHA-pinning
   policy can refuse; v4 pins it by SHA. The site is unchanged: v4 leaves dotfiles out, and the site

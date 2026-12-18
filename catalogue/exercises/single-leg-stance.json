@@ -1,0 +1,195 @@
+{
+  "$schema": "https://openexercise.org/schema/v0/exercise.json",
+  "aliases": [
+    {
+      "text": "Single-Leg Balance",
+      "kind": "common"
+    },
+    {
+      "text": "Single Leg Stand",
+      "kind": "common"
+    },
+    {
+      "text": "One-Leg Stand",
+      "kind": "common"
+    },
+    {
+      "text": "One-Leg Balance",
+      "kind": "common"
+    },
+    {
+      "text": "Stand on One Leg",
+      "kind": "common"
+    }
+  ],
+  "anatomy": {
+    "muscles": [
+      {
+        "muscle": "gluteus-medius",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "foot-intrinsics",
+        "role": "prime-mover"
+      },
+      {
+        "muscle": "soleus",
+        "role": "synergist"
+      },
+      {
+        "muscle": "peroneals",
+        "role": "synergist"
+      },
+      {
+        "muscle": "tibialis-anterior",
+        "role": "synergist"
+      },
+      {
+        "muscle": "transversus-abdominis",
+        "role": "stabilizer"
+      }
+    ],
+    "joints": [
+      {
+        "joint": "ankle",
+        "actions": [
+          "isometric-stabilization"
+        ]
+      },
+      {
+        "joint": "knee",
+        "actions": [
+          "isometric-stabilization"
+        ]
+      },
+      {
+        "joint": "hip",
+        "actions": [
+          "isometric-stabilization"
+        ]
+      }
+    ]
+  },
+  "classification": {
+    "modalities": [
+      "balance",
+      "rehabilitation"
+    ],
+    "movement_patterns": [
+      "balance"
+    ],
+    "mechanics": "not-applicable",
+    "force": "static",
+    "kinetic_chain": "closed",
+    "laterality": "unilateral",
+    "planes": [
+      "sagittal",
+      "frontal",
+      "transverse"
+    ],
+    "contraction": [
+      "isometric"
+    ],
+    "level": "beginner"
+  },
+  "equipment": {
+    "optional": [
+      "wall",
+      "chair"
+    ],
+    "required": []
+  },
+  "id": "oec:single-leg-stance",
+  "instructions": {
+    "setup": [
+      "Stand tall on a firm, level floor beside a wall, counter or sturdy chair you can hold if you need to.",
+      "Shift your weight onto one foot, keeping that knee slightly soft."
+    ],
+    "steps": [
+      "Lift the other foot just off the floor without letting it rest against the standing leg.",
+      "Hold the position with your eyes open, using the support only as much as you need.",
+      "Lower the foot after the set time and repeat on the other leg."
+    ],
+    "breathing": "Breathe steadily and calmly throughout the hold.",
+    "cues": [
+      "Stand tall",
+      "Keep your hips level",
+      "Spread your weight across the whole foot"
+    ],
+    "common_faults": [
+      {
+        "fault": "Resting the lifted foot against the standing leg.",
+        "correction": "Keep the lifted foot clear of the standing leg."
+      },
+      {
+        "fault": "The hip on the lifted side dropping.",
+        "correction": "Press down through the standing foot and keep your hips level."
+      }
+    ],
+    "safety": {
+      "precautions": [
+        "Stand within reach of a wall, counter or sturdy chair so you can steady yourself."
+      ],
+      "spotter": "not-needed"
+    }
+  },
+  "measurement": {
+    "duration_counted": "per-side",
+    "load": {
+      "kind": "none"
+    },
+    "profiles": [
+      {
+        "required": [
+          "duration"
+        ],
+        "optional": [
+          "rpe"
+        ]
+      }
+    ],
+    "records": {}
+  },
+  "name": "Single-Leg Stance",
+  "provenance": {
+    "generated": [
+      "/name",
+      "/summary",
+      "/classification",
+      "/anatomy",
+      "/equipment",
+      "/measurement",
+      "/instructions",
+      "/setup",
+      "/relations"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "review": {
+      "status": "machine-generated",
+      "model": "claude-opus-5-5",
+      "at": "2026-12-18"
+    }
+  },
+  "relations": [
+    {
+      "type": "progression-of",
+      "target": "oec:tandem-stance"
+    },
+    {
+      "type": "regression-of",
+      "target": "oec:single-leg-balance-with-eyes-closed"
+    },
+    {
+      "type": "regression-of",
+      "target": "oec:bosu-single-leg-balance"
+    }
+  ],
+  "setup": {
+    "position": "standing",
+    "stance": {
+      "kind": "single-leg"
+    }
+  },
+  "status": "active",
+  "summary": "Standing on one leg with the eyes open on a firm floor, held for time; the usual balance exercise and test in fall-prevention programmes."
+}

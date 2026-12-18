@@ -214,6 +214,10 @@
     {
       "type": "substitute-for",
       "target": "oec:bodyweight-squat"
+    },
+    {
+      "type": "progression-of",
+      "target": "oec:sit-to-stand"
     }
   ],
   "setup": {
