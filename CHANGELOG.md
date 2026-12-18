@@ -14,7 +14,7 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
 
 - **Person review of 307 records** the verification pipeline handed on: 68 with questions from the
   fix pass and 239 with issues from the check (`catalogue/verification/batch-2.json`).
-- **No record is `community-reviewed` or `expert-reviewed` yet:** 382 are still
+- **No record is `community-reviewed` or `expert-reviewed` yet:** 387 are still
   `machine-generated` and 17 `unreviewed`. Review in the order Lifterclub users log them
   (`catalogue/REVIEW.md` §5).
 - **No qualified expert reviewers** are listed in [GOVERNANCE.md](GOVERNANCE.md), so nothing can be
@@ -25,6 +25,14 @@ Known gaps and deferred work, removed when it ships (and recorded under Unreleas
   ([GOVERNANCE.md](GOVERNANCE.md), Versions).
 
 ## Unreleased
+
+## v0.6.0 (2026-12-18)
+
+Five records for the words older adults and physiotherapists use, and alias changes that change
+what matches: "March in Place" now matches `oec:high-knee-march`, and "Heel Raise" matches
+`oec:standing-calf-raise`. Apps that store IDs keep their earlier matches. The release also states
+the ID promise in SPEC §3, stops the site listing `replaced` records, and adds the developer guide.
+822 records: 418 `machine-verified`, 387 `machine-generated`, 17 `unreviewed`.
 
 - **Records (additions), words older adults and physiotherapists use (#41):** `oec:sit-to-stand`
   (Sit to Stand, Chair Stand, Chair Rise: sitting fully down on a chair, the 30-second chair stand
