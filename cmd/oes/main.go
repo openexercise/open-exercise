@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/openexercise/open-exercise/internal/oes"
+	"github.com/openexercise/open-exercise/oes"
 )
 
 func main() {

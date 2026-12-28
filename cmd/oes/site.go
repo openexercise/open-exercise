@@ -19,7 +19,7 @@ import (
 	"github.com/yuin/goldmark/extension"
 	"github.com/yuin/goldmark/parser"
 
-	"github.com/openexercise/open-exercise/internal/oes"
+	"github.com/openexercise/open-exercise/oes"
 )
 
 //go:embed templates/*.html templates/style.css templates/search.js

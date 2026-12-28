@@ -19,7 +19,7 @@ func validDoc() map[string]any {
 }
 
 func TestValidate(t *testing.T) {
-	v, err := NewValidator("../..")
+	v, err := NewValidator("..")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -86,11 +86,11 @@ func TestValidate(t *testing.T) {
 }
 
 func TestExamplesAreValid(t *testing.T) {
-	v, err := NewValidator("../..")
+	v, err := NewValidator("..")
 	if err != nil {
 		t.Fatal(err)
 	}
-	paths, err := filepath.Glob("../../examples/*.json")
+	paths, err := filepath.Glob("../examples/*.json")
 	if err != nil || len(paths) == 0 {
 		t.Fatalf("no examples: %v", err)
 	}
@@ -120,7 +120,7 @@ func TestCheckCatalogue(t *testing.T) {
 }
 
 func TestVocabularyParentsExist(t *testing.T) {
-	vocabs, err := LoadVocabularies("../..")
+	vocabs, err := LoadVocabularies("..")
 	if err != nil {
 		t.Fatal(err)
 	}

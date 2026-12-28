@@ -3,9 +3,11 @@
 package oes
 
 import (
+	"bytes"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io/fs"
 	"maps"
 	"os"
 	"path/filepath"
@@ -47,6 +49,40 @@ func NewValidator(root string) (*Validator, error) {
 	vocabs, err := LoadVocabularies(root)
 	if err != nil {
 		return nil, err
+	}
+	return &Validator{schema: schema, Vocabs: vocabs}, nil
+}
+
+// NewValidatorFS compiles an embedded exercise schema and reads vocabularies from vocab/v0 in fsys.
+func NewValidatorFS(schemaJSON []byte, fsys fs.FS) (*Validator, error) {
+	doc, err := jsonschema.UnmarshalJSON(bytes.NewReader(schemaJSON))
+	if err != nil {
+		return nil, fmt.Errorf("decode schema: %w", err)
+	}
+	c := jsonschema.NewCompiler()
+	const schemaURL = "https://openexercise.org/schema/v0/exercise.json"
+	if err := c.AddResource(schemaURL, doc); err != nil {
+		return nil, fmt.Errorf("add schema: %w", err)
+	}
+	schema, err := c.Compile(schemaURL)
+	if err != nil {
+		return nil, fmt.Errorf("compile schema: %w", err)
+	}
+	paths, err := fs.Glob(fsys, "vocab/v0/*.json")
+	if err != nil {
+		return nil, fmt.Errorf("list vocabularies: %w", err)
+	}
+	vocabs := make(map[string]Vocabulary, len(paths))
+	for _, p := range paths {
+		data, err := fs.ReadFile(fsys, p)
+		if err != nil {
+			return nil, fmt.Errorf("read vocabulary: %w", err)
+		}
+		var v Vocabulary
+		if err := json.Unmarshal(data, &v); err != nil {
+			return nil, fmt.Errorf("decode %s: %w", p, err)
+		}
+		vocabs[v.Name] = v
 	}
 	return &Validator{schema: schema, Vocabs: vocabs}, nil
 }
