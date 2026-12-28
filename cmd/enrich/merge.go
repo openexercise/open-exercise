@@ -19,7 +19,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/openexercise/open-exercise/internal/oes"
+	"github.com/openexercise/open-exercise/oes"
 )
 
 // The saved answers in sources/enrichment all came from one run: this model, on this day. merge

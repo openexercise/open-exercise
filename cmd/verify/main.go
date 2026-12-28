@@ -27,7 +27,7 @@ import (
 	"cloud.google.com/go/auth"
 	"google.golang.org/genai"
 
-	"github.com/openexercise/open-exercise/internal/oes"
+	"github.com/openexercise/open-exercise/oes"
 )
 
 // thinking is the checking model's thinking level: a check is worth the extra reasoning.

@@ -8,7 +8,7 @@ import (
 )
 
 func TestMarkReviewed(t *testing.T) {
-	raw, err := os.ReadFile("../../catalogue/exercises/barbell-bench-press.json")
+	raw, err := os.ReadFile("../catalogue/exercises/barbell-bench-press.json")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -50,7 +50,7 @@ func TestMarkReviewed(t *testing.T) {
 }
 
 func TestReviewedRecordsAreChecked(t *testing.T) {
-	raw, _ := os.ReadFile("../../catalogue/exercises/barbell-bench-press.json")
+	raw, _ := os.ReadFile("../catalogue/exercises/barbell-bench-press.json")
 	var e Exercise
 	_ = json.Unmarshal(raw, &e)
 	e.Provenance.Review = &Review{Status: CommunityReviewed}
@@ -81,7 +81,7 @@ func decode(t *testing.T, raw []byte) any {
 }
 
 func TestMarkVerified(t *testing.T) {
-	raw, err := os.ReadFile("../../catalogue/exercises/barbell-bench-press.json")
+	raw, err := os.ReadFile("../catalogue/exercises/barbell-bench-press.json")
 	if err != nil {
 		t.Fatal(err)
 	}

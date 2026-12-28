@@ -27,7 +27,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/openexercise/open-exercise/internal/oes"
+	"github.com/openexercise/open-exercise/oes"
 )
 
 const (
